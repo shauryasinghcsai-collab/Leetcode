@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1672-richest-customer-wealth](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1901-find-a-peak-element-ii](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [1929-concatenation-of-array](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1929-concatenation-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [1254-number-of-closed-islands](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1254-number-of-closed-islands) |
+| [1672-richest-customer-wealth](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1901-find-a-peak-element-ii](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
