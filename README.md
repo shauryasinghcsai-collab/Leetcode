@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/0206-reverse-linked-list) |
+| [1922-count-good-numbers](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1922-count-good-numbers) |
 ## Array
 |  |
 | ------- |
@@ -328,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1922-count-good-numbers](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/1922-count-good-numbers) |
 | [2235-add-two-integers](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/shauryasinghcsai-collab/Leetcode/tree/master/3360-stone-removal-game) |
